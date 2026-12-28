@@ -5,18 +5,6 @@ An independently developed commercial volleyball roguelite built with Unity and 
 
 [View on Steam](https://store.steampowered.com/app/3861120/Hangtime/)
 
-
-
-## Gameplay
-
-<img src="Screenshot1.jpg" width="100%">
-
-<p align="center">
-  <img src="Screenshot2.jpg" width="49%">
-  <img src="Screenshot3.jpg" width="49%">
-</p>
-
-
 ## Overview
 
 Hangtime! combines fast-paced volleyball gameplay with roguelite progression, unique opponents, and stackable upgrades.
@@ -30,6 +18,16 @@ Developed independently over approximately six months, I handled the entire prod
 - Featured on Steam's New & Trending front page at launch
 - Built and managed a Discord community of approximately 600 members
 - Successfully launched and maintained a commercial software product
+
+
+## Gameplay
+
+<img src="Screenshot1.jpg" width="100%">
+
+<p align="center">
+  <img src="Screenshot2.jpg" width="49%">
+  <img src="Screenshot3.jpg" width="49%">
+</p>
 
 ## Technical Highlights
 
