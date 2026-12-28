@@ -6,13 +6,16 @@ An independently developed commercial volleyball roguelite built with Unity and 
 [View on Steam](https://store.steampowered.com/app/3861120/Hangtime/)
 
 
+
 ## Gameplay
 
-![Gameplay Screenshot 1](Screenshot1.jpg)
+<img src="Screenshot1.jpg" width="100%">
 
-![Gameplay Screenshot 2](Screenshot2.jpg)
+<p align="center">
+  <img src="Screenshot2.jpg" width="49%">
+  <img src="Screenshot3.jpg" width="49%">
+</p>
 
-![Gameplay Screenshot 3](Screenshot3.jpg)
 
 ## Overview
 
